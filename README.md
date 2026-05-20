@@ -25,6 +25,7 @@ Das Projekt verfolgt keine Parteiinteressen. Ziel ist es, **konkrete, umsetzbare
 | 🏘️ Wohnungsmarkt | [`/reformen/wohnungsmarkt/`](reformen/wohnungsmarkt/) | 🔵 Offen für Beiträge | 01.05.2026 |
 | 🌱 Klima & Energie | [`/reformen/klima-energie/`](reformen/klima-energie/) | 🔵 Offen für Beiträge | 01.05.2026 |
 | 🏛️ Verwaltung & Digitalisierung | [`/reformen/verwaltung/`](reformen/verwaltung/) | 🔵 Offen für Beiträge | 01.05.2026 |
+| 🤖 KI-Transformation | [`/reformen/ki-transformation/`](reformen/ki-transformation/) | 🟡 In Bearbeitung | 20.05.2026 |
 
 ## 🚀 Wie kann ich mitmachen?
 
