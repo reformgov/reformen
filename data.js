@@ -66,6 +66,14 @@ const REFORMS = [
     progress: 5,
     status:   "open",
     updated:  "2026-05-01"
+  },
+  {
+    id:       "ki-transformation",
+    label:    "KI-Transformation",
+    icon:     "smart_toy",
+    progress: 5,
+    status:   "open",
+    updated:  "2026-05-20"
   }
 ];
 
@@ -79,7 +87,8 @@ const REFORM_DESCRIPTIONS = {
   bildung:            "Chancengerechtigkeit, Digitalisierung und Exzellenz – von der Kita bis zur Hochschule.",
   wohnungsmarkt:      "Bezahlbares Wohnen, sozialer Wohnungsbau und Eigentumsförderung in Ballungsräumen.",
   "klima-energie":    "Klimaschutz und Energiewende mit wirtschaftlicher Vernunft – Transformation statt Stillstand.",
-  verwaltung:         "Bürokratieabbau, E-Government und ein moderner öffentlicher Dienst."
+  verwaltung:         "Bürokratieabbau, E-Government und ein moderner öffentlicher Dienst.",
+  "ki-transformation": "KI als Chance begreifen – für Wirtschaft, Staat und Gesellschaft. Verantwortungsvolle Transformation statt Stillstand."
 };
 
 const REPO_BASE = "https://github.com/reformgov/reformen/tree/main/reformen";
