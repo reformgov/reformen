@@ -45,8 +45,8 @@ function renderProgressList() {
   const container = document.getElementById("progress-list");
   if (!container) return;
 
-  // Nur die ersten 5 im Hero anzeigen
-  const visible = REFORMS.slice(0, 5);
+  // Zeige alle Reformbereiche im Hero an (zuvor: nur die ersten 5)
+  const visible = REFORMS;
 
   container.innerHTML = visible.map(r => `
     <li class="progress-item" data-reform-id="${r.id}">
