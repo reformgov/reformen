@@ -141,8 +141,9 @@ function updateProgressBars() {
     if (label) label.textContent = pct + "\u202f%";
   });
 
-  // Cards ebenfalls neu rendern
+  // Cards neu rendern, dann DIP-Badges wieder einblenden
   renderCards();
+  if (typeof updateDipBadges === "function") updateDipBadges();
 }
 
 /**

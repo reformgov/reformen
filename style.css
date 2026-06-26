@@ -443,6 +443,40 @@ nav a:hover { color: var(--text); background: var(--bg-soft); }
 .card-new .card-icon { margin: 0 auto 0.75rem; }
 .card-new h4 { color: var(--muted); }
 
+/* ── DIP-Bundestag-Badge ── */
+.dip-badge {
+  display: none;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
+  padding: 0.35rem 0.6rem;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  font-size: 0.7rem;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+  user-select: none;
+}
+.dip-badge:hover {
+  background: rgba(26,79,214,0.06);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.dip-badge-icon {
+  font-size: 0.75rem !important;
+  flex-shrink: 0;
+}
+.dip-badge-text { flex: 1; }
+.dip-badge-arrow {
+  font-size: 0.65rem;
+  font-weight: 600;
+  opacity: 0.6;
+  letter-spacing: 0.02em;
+}
+.dip-badge:hover .dip-badge-arrow { opacity: 1; }
+
 /* ── HOW IT WORKS ── */
 .how-section {
   background: var(--white);

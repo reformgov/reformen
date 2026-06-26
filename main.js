@@ -13,6 +13,9 @@ document.addEventListener("DOMContentLoaded", () => {
   loadLiveProgress().catch(() => {
     showProgressSource("error");
   });
+
+  // Parlamentarische Aktivität aus DIP Bundestag nachladen
+  loadDipData().catch(err => console.warn("DIP-API nicht erreichbar:", err));
 });
 
 /* ── Hilfsfunktionen ── */
@@ -96,7 +99,7 @@ function renderCards() {
   if (!grid) return;
 
   const cards = REFORMS.map(r => `
-    <a class="card" href="${REPO_BASE}/${r.id}" target="_blank" rel="noopener">
+    <a class="card" href="${REPO_BASE}/${r.id}" target="_blank" rel="noopener" data-reform-id="${r.id}">
       <div class="card-header">
         <div class="card-icon"><span class="material-icons">${r.icon}</span></div>
         <span class="badge ${statusBadgeClass(r.status)}">
@@ -111,6 +114,7 @@ function renderCards() {
         </span>
         <span class="card-updated">Aktualisiert: ${formatDate(r.updated)}</span>
       </div>
+      <span class="dip-badge" title="Aktuelle Gesetzgebungsvorgänge im Deutschen Bundestag (Quelle: DIP)"></span>
     </a>
   `).join("");
 
