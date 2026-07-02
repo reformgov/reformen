@@ -21,19 +21,27 @@ document.addEventListener("DOMContentLoaded", () => {
 /* ── Hilfsfunktionen ── */
 
 function statusLabel(status) {
-  return status === "active" ? "In Bearbeitung" : "Beiträge gesucht";
+  if (status === "done")   return "Abgeschlossen";
+  if (status === "active") return "In Bearbeitung";
+  return "Beiträge gesucht";
 }
 
 function statusBadgeClass(status) {
-  return status === "active" ? "badge-active" : "badge-open";
+  if (status === "done")   return "badge-done";
+  if (status === "active") return "badge-active";
+  return "badge-open";
 }
 
 function statusIcon(status) {
-  return status === "active" ? "edit" : "add_circle_outline";
+  if (status === "done")   return "check_circle";
+  if (status === "active") return "edit";
+  return "add_circle_outline";
 }
 
 function cardCta(status) {
-  return status === "active" ? "Vorschlag lesen" : "Beitragen";
+  if (status === "done")   return "Mehr erfahren";
+  if (status === "active") return "Vorschlag lesen";
+  return "Beitragen";
 }
 
 function formatDate(iso) {
@@ -112,7 +120,9 @@ function renderCards() {
         <span class="card-cta">
           ${cardCta(r.status)} <span class="material-icons" style="font-size:0.9rem">arrow_forward</span>
         </span>
-        <span class="card-updated">Aktualisiert: ${formatDate(r.updated)}</span>
+        <span class="card-source-gov" data-gov-url="${GOV_SOURCE.url}" title="${GOV_SOURCE.label}" onclick="event.preventDefault();event.stopPropagation();window.open(this.dataset.govUrl,'_blank')">
+          <span class="material-icons">policy</span>${GOV_SOURCE.shortLabel}
+        </span>
       </div>
       <span class="dip-badge" title="Aktuelle Gesetzgebungsvorgänge im Deutschen Bundestag (Quelle: DIP)"></span>
     </a>
