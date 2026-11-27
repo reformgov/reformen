@@ -2,7 +2,7 @@
 
 Ein Open-Source-Web-Tool für niedrigschwellige Bürgerbeteiligung an faktenbasierten Reformvorschlägen.
 
-\> **Status:** Konzeptphase. Es gibt noch keinen lauffähigen Code. Das Projekt wird für den [Prototype Fund](https://www.prototypefund.de/) (Förderlinie Innovation, Jahrgang 03) beantragt. Nach Bewilligung bzw. Absage Status anpassen.
+&gt; **Status:** Konzeptphase. Es gibt noch keinen lauffähigen Code. Das Projekt wird für den [Prototype Fund](https://www.prototypefund.de/) (Förderlinie Innovation, Jahrgang 03) beantragt. Nach Bewilligung bzw. Absage Status anpassen.
 
 ## Worum geht es?
 
@@ -79,7 +79,7 @@ Kontakt: bjoern@burkhard.online
 
 ## Lizenz
 
-*   Code: [MIT](LICENSE)
+*   Code: [MIT](./LICENSE)
 *   Inhalte und Texte: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
 
 Die Lizenztexte liegen im Hauptrepository (`LICENSE` für MIT, `LICENSE-CONTENT` für CC BY 4.0).
