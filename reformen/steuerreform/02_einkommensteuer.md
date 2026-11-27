@@ -68,4 +68,4 @@ Werbungskosten, Sonderausgaben, außergewöhnliche Belastungen sowie zahlreiche 
 
 ---
 
-*[CC BY 4.0](../../LICENSE) – ReformGov Contributors*
+*[CC BY 4.0](../../LICENSE-CONTENT) – ReformGov Contributors*

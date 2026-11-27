@@ -82,4 +82,4 @@ Kontakt: bjoern@burkhard.online
 *   Code: [MIT](LICENSE)
 *   Inhalte und Texte: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
 
-⚠️ Eine Datei `LICENSE` mit dem MIT-Lizenztext und dem Jahr 2026 sowie den Namen der Urheber:innen anlegen.
+Die Lizenztexte liegen im Hauptrepository (`LICENSE` für MIT, `LICENSE-CONTENT` für CC BY 4.0).

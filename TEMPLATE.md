@@ -121,4 +121,4 @@
 
 ---
 
-*Dieser Vorschlag steht unter [CC BY 4.0](../../LICENSE) – freie Nutzung mit Quellenangabe.*
+*Dieser Vorschlag steht unter [CC BY 4.0](../../LICENSE-CONTENT) – freie Nutzung mit Quellenangabe.*

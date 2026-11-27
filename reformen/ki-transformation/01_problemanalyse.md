@@ -78,4 +78,4 @@ Deutschland und Europa hinken bei der Entwicklung und Anwendung von KI hinter de
 
 ---
 
-*[CC BY 4.0](../../LICENSE) – ReformGov Contributors*
+*[CC BY 4.0](../../LICENSE-CONTENT) – ReformGov Contributors*

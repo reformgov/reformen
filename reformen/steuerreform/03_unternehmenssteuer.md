@@ -72,4 +72,4 @@ Komplexe Regeln zur Verlustverrechnung, Zinsschranke, Hinzurechnungsbesteuerung 
 
 ---
 
-*[CC BY 4.0](../../LICENSE) – ReformGov Contributors*
+*[CC BY 4.0](../../LICENSE-CONTENT) – ReformGov Contributors*

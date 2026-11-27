@@ -101,4 +101,4 @@ Die deutsche öffentliche Verwaltung gilt als einer der größten Arbeitgeber de
 
 ---
 
-*[CC BY 4.0](../../LICENSE) – ReformGov Contributors*
+*[CC BY 4.0](../../LICENSE-CONTENT) – ReformGov Contributors*

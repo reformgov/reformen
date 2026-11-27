@@ -123,4 +123,4 @@ Unterschiedliche Steuersätze erzeugen erheblichen Klassifizierungsaufwand für 
 
 ---
 
-*[CC BY 4.0](../../LICENSE) – ReformGov Contributors*
+*[CC BY 4.0](../../LICENSE-CONTENT) – ReformGov Contributors*

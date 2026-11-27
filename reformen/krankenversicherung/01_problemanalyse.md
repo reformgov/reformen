@@ -62,4 +62,4 @@ Deutschland hat eines der teuersten Gesundheitssysteme der Welt, mit gemischten 
 
 ---
 
-*[CC BY 4.0](../../LICENSE) – ReformGov Contributors*
+*[CC BY 4.0](../../LICENSE-CONTENT) – ReformGov Contributors*

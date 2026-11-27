@@ -85,4 +85,4 @@ Mit dem EU AI Act (in Kraft seit August 2024) hat Europa den ersten umfassenden 
 
 ---
 
-*[CC BY 4.0](../../LICENSE) – ReformGov Contributors*
+*[CC BY 4.0](../../LICENSE-CONTENT) – ReformGov Contributors*

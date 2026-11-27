@@ -80,4 +80,4 @@ Deutschland investiert seit 2018 erheblich in KI – die Bundesregierung hat meh
 
 ---
 
-*[CC BY 4.0](../../LICENSE) – ReformGov Contributors*
+*[CC BY 4.0](../../LICENSE-CONTENT) – ReformGov Contributors*

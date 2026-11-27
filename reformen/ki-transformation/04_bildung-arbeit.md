@@ -89,4 +89,4 @@ KI verändert die Arbeitswelt in einem historisch beispiellosen Tempo. Routinet�
 
 ---
 
-*[CC BY 4.0](../../LICENSE) – ReformGov Contributors*
+*[CC BY 4.0](../../LICENSE-CONTENT) – ReformGov Contributors*

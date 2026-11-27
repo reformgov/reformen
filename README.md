@@ -5,7 +5,7 @@
 \> crowdsourced, transparent und frei für alle zugänglich.
 
 ![Mitmachen willkommen](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)  
-![Lizenz: CC BY 4.0](https://img.shields.io/badge/Lizenz-CC%20BY%204.0-blue.svg)  
+![Lizenz: MIT + CC BY 4.0](https://img.shields.io/badge/Lizenz-MIT%20%2B%20CC%20BY%204.0-blue.svg)  
 ![Diskussionen](https://img.shields.io/github/discussions/reformgov/reformen)
 
 ## 🎯 Ziel dieses Projekts
@@ -67,8 +67,8 @@ reformen/
 
 ## 📜 Lizenz
 
-Alle Inhalte in diesem Repository stehen unter der  
-\*\*[Creative Commons Namensnennung 4.0 International (CC BY 4.0)](LICENSE)\*\* Lizenz.
+- **Inhalte und Texte:** [Creative Commons Namensnennung 4.0 International (CC BY 4.0)](LICENSE-CONTENT)
+- **Code:** [MIT-Lizenz](LICENSE)
 
 Das bedeutet: Du darfst die Inhalte frei verwenden, teilen und verändern –  
 solange du die Quelle nennst.

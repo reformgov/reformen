@@ -64,4 +64,4 @@ Die gesetzliche Rentenversicherung (GRV) ist die wichtigste Säule der Altersvor
 
 ---
 
-*[CC BY 4.0](../../LICENSE) – ReformGov Contributors*
+*[CC BY 4.0](../../LICENSE-CONTENT) – ReformGov Contributors*
