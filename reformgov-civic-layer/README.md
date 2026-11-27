@@ -79,7 +79,7 @@ Kontakt: bjoern@burkhard.online
 
 ## Lizenz
 
-*   Code: [MIT](./LICENSE)
+*   Code: [MIT](../LICENSE)
 *   Inhalte und Texte: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
 
 Die Lizenztexte liegen im Hauptrepository (`LICENSE` für MIT, `LICENSE-CONTENT` für CC BY 4.0).
