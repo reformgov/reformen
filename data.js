@@ -24,7 +24,7 @@ const REFORMS = [
     label:    "Krankenversicherung",
     icon:     "health_and_safety",
     progress: 100,
-    status:   "done",
+    status:   "active",
     updated:  "2026-07-02"
   },
   {
